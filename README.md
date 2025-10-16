@@ -1,6 +1,5 @@
 # <img src="logo.svg" alt="solady" height="118" width="305"/>
 
-[![NPM][npm-shield]][npm-url]
 [![CI][ci-shield]][ci-url]
 [![Solidity][solidity-shield]][solidity-ci-url]
 [![Docs][docs-shield]][docs-url]
